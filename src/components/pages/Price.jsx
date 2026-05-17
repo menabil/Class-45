@@ -66,7 +66,7 @@ const Price = () => {
                     Step-3
                   </p>
                 </Flex>
-                <h3 className="md:w-[300px] w-[250px] text-[#202427] font-openSan font-semibold md:text-3xl text-2xl pb-5">
+                <h3 className="md:w-[400px] w-[250px] text-[#202427] font-openSan font-semibold md:text-3xl text-2xl pb-5">
                   Launching the Application
                 </h3>
                 <p className="md:w-[350px] w-[250px] text-[#6C7D93] font-nuni font-semibold md:text-lg text-sm leading-7">
