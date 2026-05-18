@@ -6,7 +6,7 @@ import Flex from "../Flex";
 
 const Review = () => {
   return (
-    <Container className={"md:pt-15 pt-10"}>
+    <Container className={"pt-15"}>
       <Flex className={"gap-x-6 flex-col md:flex-row gap-y-5"}>
         <div className="md:w-[40%] text-center md:text-left">
           <Image imgSrc={bannerLogo} className={"mx-auto md:mx-0 w-25 mb-4"} />
