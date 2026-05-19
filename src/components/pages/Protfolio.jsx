@@ -27,7 +27,7 @@ const Protfolio = () => {
             Work Showcase
           </h1>
 
-          <div className="hidden md:flex justify-center gap-x-7 py-[45px] text-[#6C7D93] font-semibold text-lg">
+          <div className="flex justify-center flex-wrap gap-5 md:gap-7 py-[45px] text-[#6C7D93] font-semibold text-lg">
             <button
               className="hover:text-[#FF7628] duration-300 cursor-pointer"
               data-filter="all"
@@ -61,16 +61,15 @@ const Protfolio = () => {
           </div>
         </header>
         <div
-          className="flex flex-wrap gap-5 md:flex-row pt-7 md:pt-0"
+          className="flex flex-wrap gap-5 md:flex-row pt-7 md:pt-0 justify-center"
           ref={containerRef}
         >
           <div className="bg-[#C4C4C4] px-[138px] py-[172px] rounded-[20px] mix bOne"></div>
-          <div className="bg-[#C4C4C4] px-[280px] py-[172px] rounded-[20px] hidden md:block mix bTwo"></div>
-          <div className="bg-[#C4C4C4] px-[138px] py-[172px] rounded-[20px] mix bTwo"></div>
-          <div className="bg-[#C4C4C4] px-[138px] py-[172px] rounded-[20px] md:hidden mix bThr"></div>
-          <div className="bg-[#C4C4C4] px-[207px] py-[216px] rounded-[20px] hidden md:block mix bFor"></div>
-          <div className="bg-[#C4C4C4] px-[164px] py-[216px] rounded-[20px] hidden md:block mix bThr"></div>
-          <div className="bg-[#C4C4C4] px-[185px] py-[216px] rounded-[20px] hidden md:block mix bOne"></div>
+          <div className="bg-[#C4C4C4] md:px-[280px] md:py-[172px] px-[138px] py-[172px] rounded-[20px] mix bTwo"></div>
+          <div className="bg-[#C4C4C4] md:px-[138px] md:py-[172px] px-[138px] py-[172px] rounded-[20px] mix bThr"></div>
+          <div className="bg-[#C4C4C4] md:px-[207px] md:py-[216px] px-[138px] py-[172px] rounded-[20px] mix bFor"></div>
+          <div className="bg-[#C4C4C4] md:px-[164px] md:py-[216px] px-[138px] py-[172px] rounded-[20px] mix bThr"></div>
+          <div className="bg-[#C4C4C4] md:px-[185px] md:py-[216px] px-[138px] py-[172px] rounded-[20px] mix bOne"></div>
         </div>
       </Container>
     </section>
