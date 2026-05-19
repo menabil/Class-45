@@ -1,8 +1,23 @@
 import Container from "../Container";
 import Image from "../Image";
 import bannerLogo from "../../assets/bannerLogo.png";
+import { useEffect, useRef } from "react";
+import mixitup from "mixitup";
 
 const Protfolio = () => {
+  const containerRef = useRef(null);
+  useEffect(() => {
+    if (containerRef.current) {
+      mixitup(containerRef.current, {
+        animation: {
+          duration: 400,
+        },
+        selectors: {
+          target: ".mix",
+        },
+      });
+    }
+  }, []);
   return (
     <section className="pt-15">
       <Container>
@@ -12,36 +27,50 @@ const Protfolio = () => {
             Work Showcase
           </h1>
 
-          <ul className="md:flex gap-x-7 py-[45px] text-[#6C7D93]] justify-center hidden">
-            <li className="text-[#6C7D93] hover:text-[#FF7628] duration-300 cursor-pointer font-semibold text-[18px]">
+          <div className="hidden md:flex justify-center gap-x-7 py-[45px] text-[#6C7D93] font-semibold text-lg">
+            <button
+              className="hover:text-[#FF7628] duration-300 cursor-pointer"
+              data-filter="all"
+            >
               All
-            </li>
-            <li className="text-[#6C7D93] hover:text-[#FF7628] duration-300 cursor-pointer font-semibold text-[18px]">
+            </button>
+            <button
+              className="hover:text-[#FF7628] duration-300 cursor-pointer"
+              data-filter=".bOne"
+            >
               Digital Mkt
-            </li>
-            <li className="text-[#6C7D93] hover:text-[#FF7628] duration-300 cursor-pointer font-semibold text-[18px]">
+            </button>
+            <button
+              className="hover:text-[#FF7628] duration-300 cursor-pointer"
+              data-filter=".bTwo"
+            >
               Branding
-            </li>
-            <li className="text-[#6C7D93] hover:text-[#FF7628] duration-300 cursor-pointer font-semibold text-[18px]">
+            </button>
+            <button
+              className="hover:text-[#FF7628] duration-300 cursor-pointer"
+              data-filter=".bThr"
+            >
               Content Mkt
-            </li>
-            <li className="text-[#6C7D93] hover:text-[#FF7628] duration-300 cursor-pointer font-semibold text-[18px]">
+            </button>
+            <button
+              className="hover:text-[#FF7628] duration-300 cursor-pointer"
+              data-filter=".bFor"
+            >
               Social Media Mkt
-            </li>
-          </ul>
+            </button>
+          </div>
         </header>
-        <div className="pt-7 md:pt-0">
-          <div className="flex gap-5 flex-col md:flex-row">
-            <div className="bg-[#C4C4C4] px-[138px] py-[172px] rounded-[20px]"></div>
-            <div className="bg-[#C4C4C4] px-[280px] py-[172px] rounded-[20px] hidden md:block"></div>
-            <div className="bg-[#C4C4C4] px-[138px] py-[172px] rounded-[20px]"></div>
-            <div className="bg-[#C4C4C4] px-[138px] py-[172px] rounded-[20px] md:hidden"></div>
-          </div>
-          <div className="md:flex gap-x-5 pt-5 hidden">
-            <div className="bg-[#C4C4C4] px-[207px] py-[216px] rounded-[20px]"></div>
-            <div className="bg-[#C4C4C4] px-[164px] py-[216px] rounded-[20px]"></div>
-            <div className="bg-[#C4C4C4] px-[185px] py-[216px] rounded-[20px]"></div>
-          </div>
+        <div
+          className="flex flex-wrap gap-5 md:flex-row pt-7 md:pt-0"
+          ref={containerRef}
+        >
+          <div className="bg-[#C4C4C4] px-[138px] py-[172px] rounded-[20px] mix bOne"></div>
+          <div className="bg-[#C4C4C4] px-[280px] py-[172px] rounded-[20px] hidden md:block mix bTwo"></div>
+          <div className="bg-[#C4C4C4] px-[138px] py-[172px] rounded-[20px] mix bTwo"></div>
+          <div className="bg-[#C4C4C4] px-[138px] py-[172px] rounded-[20px] md:hidden mix bThr"></div>
+          <div className="bg-[#C4C4C4] px-[207px] py-[216px] rounded-[20px] hidden md:block mix bFor"></div>
+          <div className="bg-[#C4C4C4] px-[164px] py-[216px] rounded-[20px] hidden md:block mix bThr"></div>
+          <div className="bg-[#C4C4C4] px-[185px] py-[216px] rounded-[20px] hidden md:block mix bOne"></div>
         </div>
       </Container>
     </section>

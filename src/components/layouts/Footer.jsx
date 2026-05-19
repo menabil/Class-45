@@ -16,7 +16,7 @@ const Footer = () => {
                 className={"cursor-pointer mx-auto md:mx-0"}
               />
             </Link>
-            <p className="font-nuni text-[#6C7D93] text-[18px] leading-[180%] md:pt-[50px] pt-7 md:w-[430px] text-center w-[260px] mx-auto md:mx-0">
+            <p className="font-nuni text-[#6C7D93] text-[18px] leading-[180%] md:pt-[50px] pt-7 md:w-[430px] md:text-left text-center w-[260px] mx-auto md:mx-0">
               Install any demo or template with a single click. You can mix and
               match all the demos & templates. Every demo can be turned into one
               or multi-page.

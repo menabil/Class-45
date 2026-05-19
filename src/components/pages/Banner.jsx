@@ -6,9 +6,9 @@ import { Link } from "react-router-dom";
 
 const Banner = () => {
   return (
-    <section className="py-68 md:bg-[url('/src/assets/Banner.png')] md:py-[450px] bg-no-repeat bg-cover bg-center">
+    <section className="pt-25 md:bg-[url('/src/assets/Banner.png')] md:py-[450px] bg-no-repeat bg-cover bg-center">
       <Container>
-        <div className="md:mt-[150px] mt-15 absolute top-[50px]">
+        <div className="md:mt-[150px] md:absolute top-[50px]">
           <Image imgSrc={bannerLogo} className={"w-25 md:w-fit mb-4"} />
           <h1 className="md:text-[72px] text-4xl font-openSan font-extrabold md:leading-[98px] text-[#192239] md:w-[680px] w-[300px]">
             We Are Digital<span className="text-[#FF7628]"> Marketing </span>
