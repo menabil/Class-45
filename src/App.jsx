@@ -1,4 +1,3 @@
-import "./App.css";
 import RootLayouts from "./components/layouts/RootLayouts";
 import About from "./components/pages/About";
 import Service from "./components/pages/Service";
