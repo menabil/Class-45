@@ -28,7 +28,7 @@ const About = () => {
               operate as a unified,
             </p>
             <p className="text-[12px] font-papi text-[#6C7D93] pt-2.5 md:block hidden">
-              Join the 10.000+ Companys Trusting{" "}
+              Join the 10.000+ Company Trusting{" "}
             </p>
             <Image
               imgSrc={aboutLogo}

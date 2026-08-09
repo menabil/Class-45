@@ -48,10 +48,10 @@ const Header = () => {
                     <MdOutlineKeyboardArrowDown className="text-2xl pl-2" />
                   </li>
                 </Link>
-                <Link to={"/protfolio"}>
+                <Link to={"/portfolio"}>
                   <li className="flex items-center text-[18px] font-openSan font-semibold text-[#192239]">
                     <span className="hover:text-[#FF7628] hover:duration-300">
-                      Protfolio
+                      Portfolio
                     </span>
                     <MdOutlineKeyboardArrowDown className="text-2xl pl-2" />
                   </li>
@@ -105,10 +105,10 @@ const Header = () => {
                       </span>
                     </li>
                   </Link>
-                  <Link to={"/protfolio"} onClick={() => setShow(false)}>
+                  <Link to={"/portfolio"} onClick={() => setShow(false)}>
                     <li className="flex items-center text-[18px] font-openSan font-semibold text-[#192239]">
                       <span className="hover:text-[#FF7628] hover:duration-300">
-                        Protfolio
+                        Portfolio
                       </span>
                     </li>
                   </Link>

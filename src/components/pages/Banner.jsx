@@ -19,7 +19,7 @@ const Banner = () => {
             convert. Digital marketing’s development has changed the way brands
             and businesses use technology for marketing.
           </p>
-          <Link to={"/benifit"}>
+          <Link to={"/benefit"}>
             <Button className={"font-bold mt-7.5"} btnText={"Get Free Quoto"} />
           </Link>
         </div>

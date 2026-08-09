@@ -4,7 +4,7 @@ import bannerLogo from "../../assets/bannerLogo.png";
 import { useEffect, useRef } from "react";
 import mixitup from "mixitup";
 
-const Protfolio = () => {
+const Portfolio = () => {
   const containerRef = useRef(null);
   useEffect(() => {
     if (containerRef.current) {
@@ -76,4 +76,4 @@ const Protfolio = () => {
   );
 };
 
-export default Protfolio;
+export default Portfolio;

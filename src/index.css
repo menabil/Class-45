@@ -1,3 +1,10 @@
+@import "tailwindcss";
+@theme {
+  --font-openSan: "Open Sans", sans-serif;
+  --font-nuni: "Nunito", sans-serif;
+  --font-papi: "Paprika", system-ui;
+}
+
 .one {
   color: #ff7628;
   font-size: 72px;

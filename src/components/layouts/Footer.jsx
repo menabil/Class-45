@@ -38,9 +38,9 @@ const Footer = () => {
                   About
                 </p>
               </Link>
-              <Link to={"/benifit"}>
+              <Link to={"/benefit"}>
                 <p className="font-nuni text-xl font-semibold text-[#6C7D93] pb-7.5">
-                  Benifit
+                  Benefit
                 </p>
               </Link>
               <Link to={"/price"}>
